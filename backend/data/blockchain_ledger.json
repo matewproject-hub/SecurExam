@@ -22,5 +22,16 @@
     "timestamp": "2026-10-22T19:03:47.276Z",
     "onChain": true,
     "mode": "LOCAL_CONSENSUS_LEDGER"
+  },
+  {
+    "txHash": "0x328e0a3970a739f5799ae0e5abe18d50c01d40441d25ef091984672e2345f8d8",
+    "blockNumber": 2,
+    "entityId": "Q-TEST-0001",
+    "actionType": "QUESTION_CREATED",
+    "userRole": "SUBJECT_EXPERT",
+    "userIdentifier": "expert1",
+    "sha256Hash": "8074ec541e738cb003e4fb1061d4357dae19e07c4f1650d8112e53870ee3d984",
+    "timestamp": "2026-12-01T14:56:36.947Z",
+    "onChain": true
   }
 ]

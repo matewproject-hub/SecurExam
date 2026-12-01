@@ -18,6 +18,46 @@
   ],
   "questions": [
     {
+      "id": "Q-MX4TLCUY",
+      "questionCode": "Q-TEST-0001",
+      "questionText": "Which control prevents replay of an authentication nonce?",
+      "correctOption": "Store the nonce until it expires and reject reuse",
+      "distractors": [
+        "Encrypt the nonce with the server private key only",
+        "Hash the password with MD5 before storage",
+        "Disable TLS session resumption"
+      ],
+      "subject": "Computer Security",
+      "topic": "Authentication",
+      "bloomLevel": "Apply (Level 3)",
+      "courseOutcome": "CO2: Authentication",
+      "difficulty": "MEDIUM",
+      "marks": 2,
+      "distractorsWithRationale": [
+        {
+          "text": "Encrypt the nonce with the server private key only",
+          "rationale": ""
+        },
+        {
+          "text": "Hash the password with MD5 before storage",
+          "rationale": ""
+        },
+        {
+          "text": "Disable TLS session resumption",
+          "rationale": ""
+        }
+      ],
+      "rationale": "",
+      "sha256Hash": "8074ec541e738cb003e4fb1061d4357dae19e07c4f1650d8112e53870ee3d984",
+      "blockchainTx": "0x328e0a3970a739f5799ae0e5abe18d50c01d40441d25ef091984672e2345f8d8",
+      "blockNumber": 2,
+      "status": "SUBMITTED",
+      "submittedBy": "expert1",
+      "submittedRole": "SUBJECT_EXPERT",
+      "submittedAt": "2026-12-01T14:56:37.210Z",
+      "integrityVerified": true
+    },
+    {
       "id": "Q-MVJWT55D",
       "questionCode": "Q-CO-1919",
       "questionText": "what is cat",
@@ -59,6 +99,16 @@
     }
   ],
   "question_actions": [
+    {
+      "id": "ACT-MX4TLCUZ",
+      "entityId": "Q-TEST-0001",
+      "actionType": "QUESTION_CREATED",
+      "userRole": "SUBJECT_EXPERT",
+      "userIdentifier": "expert1",
+      "sha256Hash": "8074ec541e738cb003e4fb1061d4357dae19e07c4f1650d8112e53870ee3d984",
+      "txHash": "0x328e0a3970a739f5799ae0e5abe18d50c01d40441d25ef091984672e2345f8d8",
+      "timestamp": "2026-12-01T14:56:37.210Z"
+    },
     {
       "id": "ACT-MVJWT55G",
       "entityId": "Q-CO-1919",
